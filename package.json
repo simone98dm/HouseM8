@@ -55,13 +55,13 @@
     "@simone98dm/layer": "^1.0.1",
     "@tailwindcss/forms": "^0.5.9",
     "@tailwindcss/typography": "^0.5.15",
-    "@vite-pwa/nuxt": "^1.1.1",
+    "@vite-pwa/nuxt": "^2.0.5",
     "bcrypt": "^6.0.0",
     "blobatar": "^2.7.0",
     "consola": "^3.4.2",
     "eslint": "^10.13.0",
     "jose": "^6.1.0",
-    "nuxt": "^4.6.2",
+    "nuxt": "^4.7.1",
     "pdf-lib": "^1.17.1",
     "pg": "^8.16.3",
     "pinia": "^4.1.0",
@@ -79,7 +79,7 @@
     "@iconify-json/logos": "^1.2.10",
     "@iconify-json/mdi": "^1.2.3",
     "@iconify-json/ph": "^1.2.2",
-    "@lhci/cli": "^0.15.1",
+    "@lhci/cli": "^0.17.0",
     "@tailwindcss/vite": "^4.3.3",
     "@types/bcrypt": "^6.0.0",
     "@types/node": "^26.6.4",
@@ -109,5 +109,13 @@
     "vitest": "^5.0.3",
     "vue-tsc": "^3.3.9"
   },
-  "version": "0.13.0"
+  "version": "0.13.0",
+  "resolutions": {
+    "**/@mapbox/node-pre-gyp/tar": "^8.1.9",
+    "**/readdir-glob/minimatch": "^11.0.13",
+    "**/editorconfig/minimatch": "^11.0.13",
+    "**/js-beautify/glob": "^15.0.5",
+    "**/glob/minimatch": "^11.0.13",
+    "**/@tailwindcss/typography/postcss-selector-parser": "^6.1.5"
+  }
 }

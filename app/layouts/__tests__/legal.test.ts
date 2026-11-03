@@ -4,7 +4,8 @@ import { flushPromises } from '@vue/test-utils';
 import { h } from 'vue';
 import LegalLayout from '~/layouts/legal.vue';
 
-const route = vi.hoisted(() => ({ path: '/privacy' }));
+// Nuxt 4.7 inlines static <NuxtLink>s, bypassing the stub and reading `route.matched`.
+const route = vi.hoisted(() => ({ path: '/privacy', params: {}, matched: [] }));
 mockNuxtImport('useRoute', () => () => route);
 mockNuxtImport('useI18n', async () => {
   const { ref } = await import('vue');

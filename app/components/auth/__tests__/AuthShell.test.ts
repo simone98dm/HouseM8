@@ -3,7 +3,13 @@ import { mountSuspended, mockNuxtImport } from '@nuxt/test-utils/runtime';
 import AuthShell from '~/components/auth/AuthShell.vue';
 
 let mockRoute: { query: Record<string, string> } = { query: {} };
-mockNuxtImport('useRoute', () => () => mockRoute);
+// Nuxt 4.7 inlines static <NuxtLink>s, bypassing the stub and reading `route.matched`.
+mockNuxtImport('useRoute', () => () => ({
+  path: '/',
+  params: {},
+  matched: [],
+  ...mockRoute,
+}));
 
 const G = {
   mocks: { $t: (k: string) => k },

@@ -26,7 +26,13 @@ mockNuxtImport('useI18n', () => () => ({
 }));
 
 let mockRouteQuery: Record<string, string> = {};
-mockNuxtImport('useRoute', () => () => ({ query: mockRouteQuery }));
+// Nuxt 4.7 inlines static <NuxtLink>s and reads `route.matched`.
+mockNuxtImport('useRoute', () => () => ({
+  path: '/',
+  params: {},
+  matched: [],
+  query: mockRouteQuery,
+}));
 
 const navigateToMock = vi.hoisted(() => vi.fn());
 mockNuxtImport('navigateTo', () => navigateToMock);
